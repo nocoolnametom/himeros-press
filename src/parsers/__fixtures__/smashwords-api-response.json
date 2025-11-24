@@ -1,0 +1,66 @@
+{
+  "book": {
+    "id": "123456",
+    "title": "Test Book Title",
+    "short_description": "This is a short description with \"smart quotes\" and other—fancy characters…",
+    "long_description": "This is a longer description that includes more detail about the book's content. It also has 'smart quotes' and dashes – like these.",
+    "publication_date": 1672531200000,
+    "tags": ["fiction", "romance", "test"],
+    "word_count": 5000,
+    "isbn13": "9781234567890",
+    "language": {
+      "id": "1",
+      "name": "English",
+      "iso_code": "eng"
+    },
+    "series": [
+      {
+        "id": "999",
+        "name": "Test Series",
+        "number": "5"
+      }
+    ],
+    "cover": {
+      "id": "1111",
+      "file": "bookCovers/testcoverimage123",
+      "mime_type": "image/jpeg",
+      "width": 800,
+      "height": 1200
+    },
+    "cover_url": "bookCovers/testcoverimage123",
+    "contributors": [
+      {
+        "account": {
+          "id": "5555",
+          "username": "testauthor",
+          "display_name": "Test Author",
+          "name": {
+            "given_name": "Test",
+            "surname": "Author"
+          }
+        },
+        "role": "A01",
+        "ord": 0
+      }
+    ],
+    "categories": [
+      {
+        "id": "100",
+        "name": "Fiction",
+        "parents": []
+      }
+    ],
+    "price": {
+      "type": "FREE",
+      "prices": [
+        {
+          "amount": "0.00",
+          "currency": "USD",
+          "amount_int": 0
+        }
+      ]
+    },
+    "adult": false,
+    "erotica": false
+  }
+}

@@ -1,0 +1,25 @@
+# Deno
+.deno/
+.deno_cache
+coverage/
+
+# Build outputs
+himeros-press
+*.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.test-*
+test-output/
+
+# Logs
+*.log
